@@ -1,4 +1,4 @@
 # libraries needed to build the game
 
-python (I used 3.12) and pygame
+python (I used 3.12), pygame, and pyinstaller (if you want to export for others to play)
 
