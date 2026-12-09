@@ -1,0 +1,4 @@
+﻿# library needed to create the game
+
+
+pygame
