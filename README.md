@@ -24,8 +24,10 @@ This project is a dress up game featuring a male character. In this game, you ca
 **2.** Double click or extract downloaded file
 
 ## Files
-- `DressUpGame.zip` - Downloadable file with all the code and assets complied together.
-- `main.py` - Contains all the code for drawing assets, checking for events, etc. essentially runs the game.
-- `basecharacter.py` - Contains assets for the base character sprite (the starting look).
+- `DressUpGame.zip` - A downloadable file with all the code and assets complied together.
+- `main.py` - This py file contains all the code for drawing assets, checking for events, etc. essentially runs the game.
+- `basecharacter.py` - This py file contains assets for the base character sprite (the starting look).
+- `Assets` - This folder contains the assets used in the game
 - `requirement.txt` - Required libraries to build the game.
+- `pyinstaller` - Updated code made specifically to make game downloadable (bundles python files into a standalone executable, makes game runnable without python)
 
