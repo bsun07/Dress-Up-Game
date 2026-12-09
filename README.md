@@ -9,7 +9,7 @@ FINAL PROJECT || Dress up game featuring 3 different outfits
 ## About the Project
 This project is a dress up game featuring a male character. In this game, you can click through six different asset categories (front hair, back hair, shirt, pants, jacket. and shoes) with each category containing around two to three different options. This game is a call back to games I used to play growing up which, obviously, were dress up games. I enjoy dress up games even now so I felt that this would be a fitting topic for my final project. Furthermore, I have a lot of love for character design which made this project more fun as I got to see a character I created come alive in many different forms.
 
-
+## 
 
 ## Features
 - Character
