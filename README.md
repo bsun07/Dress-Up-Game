@@ -15,5 +15,7 @@ This project is a dress up game featuring a male character. In this game, you ca
 - Two to three hair / clothing options in each category
 
 ## To Play
+**1.** Download game exe below
 [Download Dress Up Game](./DressUpGame.zip)
+**2.** Double click or extract file
 
