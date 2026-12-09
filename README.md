@@ -16,12 +16,18 @@ This project is a dress up game featuring a male character. In this game, you ca
 - Six asset categories
 - Two to three hair / clothing options in each category
 
-## To Play
-**1.** Download game exe below
-
+## Installation
 [Download Dress Up Game](./DressUpGame.zip)
 
-**2.** Double click or extract downloaded file
+1. Download game exe above
+2. Double click or extract downloaded file
+
+### To Build
+1. [Install Python (3.12.0)](https://www.python.org/downloads/release/python-3120/)
+2. Open Terminal // Cmd + Space (Mac only)
+3. ```python3.12 -m pip install pygame```
+4. Open Python IDLE
+5. import pygame
 
 ## Files
 - `DressUpGame.zip` - A downloadable file with all the code and assets complied together.
