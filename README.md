@@ -22,13 +22,12 @@ This was coded with Python using Pygame, a free, open-source Python library that
 
 1. Download game exe above
 2. Double click or extract downloaded file
+3. **YOU MAY HAVE TO GIVE PERMISSION TO OPEN EXE FILES VIA SETTINGS**
 
 ### To Build
 1. [Install Python (3.12.0)](https://www.python.org/downloads/release/python-3120/)
 2. Open Terminal // Cmd + Space (Mac only)
 3. ```python3.12 -m pip install pygame```
-4. Open Python IDLE
-5. import pygame
 
 ## Files
 - `DressUpGame.zip` - A downloadable file with all the code and assets complied together.
