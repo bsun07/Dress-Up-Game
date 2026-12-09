@@ -1,4 +1,4 @@
-# MUST HAVE PYTHON TO RUN GAME
-# library needed to create the game
+# libraries needed to build the game
 
-pygame
+python (I used 3.12) and pygame
+
