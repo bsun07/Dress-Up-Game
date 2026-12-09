@@ -9,7 +9,8 @@ FINAL PROJECT || Dress up game featuring 3 different outfits
 ## About the Project
 This project is a dress up game featuring a male character. In this game, you can click through six different asset categories (front hair, back hair, shirt, pants, jacket. and shoes) with each category containing around two to three different options. This game is a call back to games I used to play growing up which, obviously, were dress up games. I enjoy dress up games even now so I felt that this would be a fitting topic for my final project. Furthermore, I have a lot of love for character design which made this project more fun as I got to see a character I created come alive in many different forms.
 
-## 
+## How This Code Works
+This was coded with Python using Pygame, a free, open-source Python library that is widely used to create 2D interactive games. The program loads all the character and clothing images from the Assets folder and organizes them into dictionaries based on their categories. Then, it creates the game window, category buttons, and clothing display slots. When the player clicks a category button, the game displays the available clothing options for that category, and when they click a clothing thumbnail, the selected item is added to the character. The character is drawn in layers, with the back hair appearing behind the base character and the clothing and front hair appearing on top. The game continuously checks for mouse clicks and other events, updates the screen to reflect the player's selections, and repeats until the player closes the window.
 
 ## Features
 - Character
