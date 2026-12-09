@@ -1,9 +1,9 @@
 # imports pygame libarary into program
 import pygame
 
-# initialize game / prepares pygane to run my game
+# initialize game / prepares pygame to run my game
 pygame.init()
-# creates fonts object with font family source sans 3 and font size 22
+# creates font object with font family: source sans 3 and font size: 22
 font = pygame.font.SysFont("Source_Sans_3", 22)
 
 # creates game window
@@ -16,7 +16,7 @@ BLUE = (106, 133, 180)
 BLUEBLACK = (9, 24, 71)
 LIGHTBLUE = (220, 226, 247)
 
-# cretes dictionary called buttons that stores the position and sizes of each asset category button
+# creates dictionary called buttons that stores the position and sizes of each asset category button
 buttons = {
     "Front Hair": pygame.Rect(285, 110, 85, 45),
     "Back Hair": pygame.Rect(375, 110, 85, 45),
