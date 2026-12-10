@@ -52,5 +52,5 @@ The program loads all the character and clothing images from the Assets folder a
 - `basecharacter.py` - This py file contains assets for the base character sprite (the starting look).
 - `Assets` - This folder contains the assets used in the game
 - `requirement.txt` - Required libraries to build the game.
-- `pyinstaller` - Updated code made specifically to make game downloadable (bundles python files into a standalone executable, makes game runnable without python)
+- `pyinstaller` - Updated code made specifically to make game downloadable (bundles python files into a standalone executable, makes game runnable without python). Ignore this unless you want to upload to web (windows only).
 - `DEMO.mov` - Video demonstrating how the dress up game works. 
