@@ -34,7 +34,7 @@ The program loads all the character and clothing images from the Assets folder a
 
 1. Download game exe above
 2. Double click or extract downloaded file
-3. **YOU MAY HAVE TO GIVE PERMISSION TO OPEN EXE FILES VIA SETTINGS**
+3. **WINDOWS ONLY // YOU MAY HAVE TO GIVE PERMISSION TO OPEN EXE FILES VIA SETTINGS**
 
 ### Via Building
 1. [Install Python (3.12.0)](https://www.python.org/downloads/release/python-3120/)
