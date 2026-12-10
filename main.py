@@ -32,7 +32,7 @@ clothesdisplay = {
     2: pygame.Rect(382.5, 395, 160, 160),
     3: pygame.Rect(382.5, 570, 160, 160),
     }
-# creates a dictionary called clothes that stores all asset images separated into their categories
+# code from forum post on stack overflow // creates a dictionary called clothes that stores all asset images separated into their categories
 clothes = {
     category: [
         pygame.transform.scale( #loads image from assets folder
@@ -66,7 +66,6 @@ wearing = {
 #stored character's base assets on a different py file and this code imports it into the main py file
 import basecharacter
 
-# variable that controls whether game continues running
 gamerun = True
 
 while gamerun:
@@ -75,7 +74,7 @@ while gamerun:
         
         # checks if player clicked close button on the game
         if event.type == pygame.QUIT:
-            gamerun = False #stops loop
+            gamerun = False 
             
         # checks whether player pressed the mouse button
         if event.type == pygame.MOUSEBUTTONDOWN:
@@ -88,7 +87,7 @@ while gamerun:
                     if button.collidepoint(event.pos): # checks if mouse is in hit box
                         selected = category # changes selected category to the button that was clicked
                         button_clicked = True # indicates category button was clicked
-                        break # stops checking wehn match is found
+                        break # stops checking when match is found
  
                 # check if clothing box was not clicked
                 if not button_clicked:
@@ -138,7 +137,7 @@ while gamerun:
 
     # draw category buttons
     for category, button in buttons.items():
-        # chercks if current category is the one selected by the player
+        # checks if current category is the one selected by the player
         if selected == category: # sets color to DARKBLUE if selected
             color = DARKBLUE
         else:
