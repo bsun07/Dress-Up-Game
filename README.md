@@ -27,14 +27,16 @@ The program loads all the character and clothing images from the Assets folder a
 - 2–3 options per category
 - Mix-and-match customization
 
-## Installation
+## To Play
+
+### Via Download
 [Download Dress Up Game](./DressUpGame.zip)
 
 1. Download game exe above
 2. Double click or extract downloaded file
 3. **YOU MAY HAVE TO GIVE PERMISSION TO OPEN EXE FILES VIA SETTINGS**
 
-## To Build
+### Via Building
 1. [Install Python (3.12.0)](https://www.python.org/downloads/release/python-3120/)
 2. Open Terminal // Cmd + Space (Mac only)
 3. ```python3.12 -m pip install pygame```
