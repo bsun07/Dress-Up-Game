@@ -1,7 +1,7 @@
 # Dress-Up-Game
 ![Poster](EX.png)
 
-FINAL PROJECT || A character dress-up game featuring six asset categories.
+FINAL PROJECT - A character dress-up game featuring six asset categories.
 **BY:** Melody Sun
 **COURSE:** Creative Coding 26/FA-MSCI-306-03 
 **SEMESTER:** Fall 2026
