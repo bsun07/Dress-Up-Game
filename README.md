@@ -38,6 +38,8 @@ The program loads all the character and clothing images from the Assets folder a
 1. [Install Python (3.12.0)](https://www.python.org/downloads/release/python-3120/)
 2. Open Terminal // Cmd + Space (Mac only)
 3. ```python3.12 -m pip install pygame```
+4. Make sure main.py, basecharacter.py, and Assets folder is in one folder
+5. Open main.py file and press run > run module
 
 ## Files
 - `DressUpGame.zip` - A downloadable file with all the code and assets complied together.
